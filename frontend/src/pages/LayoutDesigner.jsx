@@ -92,7 +92,7 @@ export default function LayoutDesigner({ selectedEventId, setNotice, role }) {
           </div>
         ))}
       </div>
-      <p className="muted">Shared with setup team: {layout.sharedWithSetupTeam ? 'Yes' : 'No'}</p>
+      <p className="muted">Shared wth setup team: {layout.sharedWithSetupTeam ? 'Yes' : 'No'}</p>
     </section>
   );
   // test commit by John
